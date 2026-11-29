@@ -130,6 +130,25 @@ Au premier lancement, la base `data/engine.db` est créée avec 12 clients, 12 c
 
 Pour arrêter le service : `Ctrl+C`.
 
+## Installation (via Git)
+
+Si vous souhaitez cloner le projet depuis GitHub :
+
+```bash
+# Cloner le dépôt
+git clone https://github.com/Andry426/Motor-engine.git
+cd Motor-engine
+
+# Créer et activer l'environnement virtuel
+python3 -m venv .venv
+source .venv/bin/activate  # Windows : .venv\Scripts\activate
+
+# Installer les dépendances
+pip install -r requirements.txt
+
+# Lancer le service
+python -m app
+
 ## Données de démonstration
 
 Charger l'historique complet :
